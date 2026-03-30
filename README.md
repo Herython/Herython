@@ -1,16 +1,19 @@
 - 👋 Hi, I’m @Herython
-- 📚 Now Studying in Dalian University of Technology, majored in Software Engineering
-- 🌱 I’m currently studying software developing, interested in AIGC & 3DGS.
+- 📚 B.Eng. in Software Engineering, Dalian University of Technology
+- 💻 Currently working as a Software Engineer, focusing on PDF processing engines (like PDFium) and related development.
+- 🛠️ Tech Stack: C++, TypeScript, Python, JavaScript
+- 🌱 Interested in AI Agents & AIGC
 - 📫 Reach me @ herythonprc@gmail.com
 
+---
+*Always eager to learn new technologies and build interesting tools!*
 
+
+<!---
 ![Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Herython&theme=dark&layout=compact&card_width=1200&border_radius=10)
 
 
 ![Contribution Status](https://github-readme-activity-graph.vercel.app/graph?username=Herython&theme=react-dark&bg_color=20232a&hide_border=true&radius=10)
-
-
-<!---
 - 👀 I’m interested in table tennis etc.
 
 Herython/Herython is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
