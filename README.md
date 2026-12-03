@@ -1,7 +1,7 @@
 - 👋 Hi, I’m @Herython
 - 📚 B.Eng. in Software Engineering, Dalian University of Technology
-- 💻 Currently working as a Software Engineer, focusing on PDF processing engines (like PDFium) and related development.
-- 🛠️ Tech Stack: C++, TypeScript, Python, JavaScript
+- 💻 Currently working as a Software Engineer, focusing on File processing engines and AI Agent development.
+- 🛠️ Tech Stack: C++, Rust, TypeScript, Python, JavaScript
 - 🌱 Interested in AI Agents & AIGC
 - 📫 Reach me @ herythonprc@gmail.com
 
